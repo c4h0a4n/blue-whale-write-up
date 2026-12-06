@@ -4,5 +4,5 @@
 5.  dive dreamhackofficial/blue-whale:1으로 도커 이미지 레이어를 분석
 6.  레이어 안에서 rm -r에 의해 삭제된 레이어를 확인
 7.  확인 후 그 레이어에있는 etc 들어가기
-8.  플레그 발견
+8.  flag 발견
 9.  
